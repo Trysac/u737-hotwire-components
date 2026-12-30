@@ -1,0 +1,1 @@
+{"lang": "ruby", "package": "u737-hotwire-components", "commands": {"install": [["bundle", "install"]], "check": [["ruby", "scripts/check.rb"]]}}
