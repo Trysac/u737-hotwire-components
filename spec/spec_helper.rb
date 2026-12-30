@@ -1,16 +1,21 @@
 # frozen_string_literal: true
 
-require "trysac/hotwire_components"
+require "simplecov"
+SimpleCov.start do
+  skip "/spec/"
+  skip "/vendor/"
+end
+
+require_relative "support/library_app"
+require_relative "support/html"
 
 RSpec.configure do |config|
-  config.expect_with :rspec do |expectations|
-    expectations.include_chain_clauses_in_custom_matcher_descriptions = true
-  end
-  config.mock_with :rspec do |mocks|
-    mocks.verify_partial_doubles = true
-  end
   config.disable_monkey_patching!
   config.warnings = true
   config.order = :random
   Kernel.srand config.seed
+
+  config.include Html
+  config.include Rack::Test::Methods, type: :request
+  config.include(Module.new { def app = LibraryApp }, type: :request)
 end

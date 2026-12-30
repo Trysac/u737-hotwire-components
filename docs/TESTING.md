@@ -19,6 +19,15 @@ ruby scripts/check.rb    # every gate, as CI and the factory run it
 - Specs are deterministic: no network, no wall clock, no dependence on order (RSpec runs them in
   random order).
 
+## What the specs cover
+
+- `spec/support/library_app.rb` starts a Rails application with SQLite in memory and its own views
+  (`spec/support/app`). The specs request its pages through Rack.
+- The HTML is read with Nokogiri: roles, names, ids that repeat and ARIA references without an element.
+- `controllers_spec.rb` compares targets, values and actions of the HTML with the source of the controllers. No spec
+  runs the JavaScript, and no browser or screen reader was used.
+- `readme_spec.rb` runs the Ruby and ERB examples of the README.
+
 ## Tiers
 
 - Local tier (every gate run, coverage measured here): unit and property specs, plus conformance

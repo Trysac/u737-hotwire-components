@@ -1,0 +1,876 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bom xmlns="http://cyclonedx.org/schema/bom/1.6" version="1">
+  <metadata>
+    <component type="application" bom-ref="root">
+      <name>u737-hotwire-components</name>
+    </component>
+  </metadata>
+  <components>
+    <component type="library" bom-ref="gem:action_text-trix@2.1.21">
+      <name>action_text-trix</name>
+      <version>2.1.21</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/action_text-trix@2.1.21</purl>
+    </component>
+    <component type="library" bom-ref="gem:actioncable@8.1.4.1">
+      <name>actioncable</name>
+      <version>8.1.4.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/actioncable@8.1.4.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:actionmailbox@8.1.4.1">
+      <name>actionmailbox</name>
+      <version>8.1.4.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/actionmailbox@8.1.4.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:actionmailer@8.1.4.1">
+      <name>actionmailer</name>
+      <version>8.1.4.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/actionmailer@8.1.4.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:actionpack@8.1.4.1">
+      <name>actionpack</name>
+      <version>8.1.4.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/actionpack@8.1.4.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:actiontext@8.1.4.1">
+      <name>actiontext</name>
+      <version>8.1.4.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/actiontext@8.1.4.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:actionview@8.1.4.1">
+      <name>actionview</name>
+      <version>8.1.4.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/actionview@8.1.4.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:activejob@8.1.4.1">
+      <name>activejob</name>
+      <version>8.1.4.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/activejob@8.1.4.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:activemodel@8.1.4.1">
+      <name>activemodel</name>
+      <version>8.1.4.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/activemodel@8.1.4.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:activerecord@8.1.4.1">
+      <name>activerecord</name>
+      <version>8.1.4.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/activerecord@8.1.4.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:activestorage@8.1.4.1">
+      <name>activestorage</name>
+      <version>8.1.4.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/activestorage@8.1.4.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:activesupport@8.1.4.1">
+      <name>activesupport</name>
+      <version>8.1.4.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/activesupport@8.1.4.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:ast@2.4.3">
+      <name>ast</name>
+      <version>2.4.3</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/ast@2.4.3</purl>
+    </component>
+    <component type="library" bom-ref="gem:base64@0.3.0">
+      <name>base64</name>
+      <version>0.3.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/base64@0.3.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:bigdecimal@4.1.4">
+      <name>bigdecimal</name>
+      <version>4.1.4</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/bigdecimal@4.1.4</purl>
+    </component>
+    <component type="library" bom-ref="gem:builder@3.3.0">
+      <name>builder</name>
+      <version>3.3.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/builder@3.3.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:bundler-audit@0.9.3">
+      <name>bundler-audit</name>
+      <version>0.9.3</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/bundler-audit@0.9.3</purl>
+    </component>
+    <component type="library" bom-ref="gem:concurrent-ruby@1.3.8">
+      <name>concurrent-ruby</name>
+      <version>1.3.8</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/concurrent-ruby@1.3.8</purl>
+    </component>
+    <component type="library" bom-ref="gem:connection_pool@3.0.3">
+      <name>connection_pool</name>
+      <version>3.0.3</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/connection_pool@3.0.3</purl>
+    </component>
+    <component type="library" bom-ref="gem:crass@1.0.10">
+      <name>crass</name>
+      <version>1.0.10</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/crass@1.0.10</purl>
+    </component>
+    <component type="library" bom-ref="gem:date@3.7.1">
+      <name>date</name>
+      <version>3.7.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/date@3.7.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:diff-lcs@1.6.2">
+      <name>diff-lcs</name>
+      <version>1.6.2</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/diff-lcs@1.6.2</purl>
+    </component>
+    <component type="library" bom-ref="gem:drb@2.3.2">
+      <name>drb</name>
+      <version>2.3.2</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/drb@2.3.2</purl>
+    </component>
+    <component type="library" bom-ref="gem:erb@6.1.0">
+      <name>erb</name>
+      <version>6.1.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/erb@6.1.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:erubi@1.13.1">
+      <name>erubi</name>
+      <version>1.13.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/erubi@1.13.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:globalid@1.5.0">
+      <name>globalid</name>
+      <version>1.5.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/globalid@1.5.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:i18n@1.15.2">
+      <name>i18n</name>
+      <version>1.15.2</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/i18n@1.15.2</purl>
+    </component>
+    <component type="library" bom-ref="gem:io-console@0.9.6">
+      <name>io-console</name>
+      <version>0.9.6</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/io-console@0.9.6</purl>
+    </component>
+    <component type="library" bom-ref="gem:irb@1.19.0">
+      <name>irb</name>
+      <version>1.19.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/irb@1.19.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:json@3.1.0">
+      <name>json</name>
+      <version>3.1.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/json@3.1.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:language_server-protocol@3.17.0.6">
+      <name>language_server-protocol</name>
+      <version>3.17.0.6</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/language_server-protocol@3.17.0.6</purl>
+    </component>
+    <component type="library" bom-ref="gem:lint_roller@1.1.0">
+      <name>lint_roller</name>
+      <version>1.1.0</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/lint_roller@1.1.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:logger@1.7.0">
+      <name>logger</name>
+      <version>1.7.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/logger@1.7.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:loofah@2.25.3">
+      <name>loofah</name>
+      <version>2.25.3</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/loofah@2.25.3</purl>
+    </component>
+    <component type="library" bom-ref="gem:mail@2.9.1">
+      <name>mail</name>
+      <version>2.9.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/mail@2.9.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:marcel@1.2.1">
+      <name>marcel</name>
+      <version>1.2.1</version>
+      <scope>required</scope>
+      <licenses>
+        <expression>Apache-2.0 AND MIT</expression>
+      </licenses>
+      <purl>pkg:gem/marcel@1.2.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:mini_mime@1.1.5">
+      <name>mini_mime</name>
+      <version>1.1.5</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/mini_mime@1.1.5</purl>
+    </component>
+    <component type="library" bom-ref="gem:minitest@6.1.0">
+      <name>minitest</name>
+      <version>6.1.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/minitest@6.1.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:net-imap@0.7.0">
+      <name>net-imap</name>
+      <version>0.7.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/net-imap@0.7.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:net-pop@0.1.2">
+      <name>net-pop</name>
+      <version>0.1.2</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/net-pop@0.1.2</purl>
+    </component>
+    <component type="library" bom-ref="gem:net-protocol@0.4.0">
+      <name>net-protocol</name>
+      <version>0.4.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/net-protocol@0.4.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:net-smtp@0.5.2">
+      <name>net-smtp</name>
+      <version>0.5.2</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/net-smtp@0.5.2</purl>
+    </component>
+    <component type="library" bom-ref="gem:nio4r@2.8.1">
+      <name>nio4r</name>
+      <version>2.8.1</version>
+      <scope>required</scope>
+      <licenses>
+        <expression>BSD-2-Clause AND MIT</expression>
+      </licenses>
+      <purl>pkg:gem/nio4r@2.8.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:nokogiri@1.20.0">
+      <name>nokogiri</name>
+      <version>1.20.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/nokogiri@1.20.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:parallel@2.3.0">
+      <name>parallel</name>
+      <version>2.3.0</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/parallel@2.3.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:parser@3.3.13.0">
+      <name>parser</name>
+      <version>3.3.13.0</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/parser@3.3.13.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:pp@0.6.4">
+      <name>pp</name>
+      <version>0.6.4</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/pp@0.6.4</purl>
+    </component>
+    <component type="library" bom-ref="gem:prettyprint@0.2.1">
+      <name>prettyprint</name>
+      <version>0.2.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/prettyprint@0.2.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:prism@2.1.0">
+      <name>prism</name>
+      <version>2.1.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/prism@2.1.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:racc@1.8.1">
+      <name>racc</name>
+      <version>1.8.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/racc@1.8.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:rack@3.2.9">
+      <name>rack</name>
+      <version>3.2.9</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/rack@3.2.9</purl>
+    </component>
+    <component type="library" bom-ref="gem:rack-session@2.1.2">
+      <name>rack-session</name>
+      <version>2.1.2</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/rack-session@2.1.2</purl>
+    </component>
+    <component type="library" bom-ref="gem:rack-test@2.3.0">
+      <name>rack-test</name>
+      <version>2.3.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/rack-test@2.3.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:rackup@2.3.1">
+      <name>rackup</name>
+      <version>2.3.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/rackup@2.3.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:rails@8.1.4.1">
+      <name>rails</name>
+      <version>8.1.4.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/rails@8.1.4.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:rails-dom-testing@2.3.0">
+      <name>rails-dom-testing</name>
+      <version>2.3.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/rails-dom-testing@2.3.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:rails-html-sanitizer@1.7.2">
+      <name>rails-html-sanitizer</name>
+      <version>1.7.2</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/rails-html-sanitizer@1.7.2</purl>
+    </component>
+    <component type="library" bom-ref="gem:railties@8.1.4.1">
+      <name>railties</name>
+      <version>8.1.4.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/railties@8.1.4.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:rainbow@3.1.1">
+      <name>rainbow</name>
+      <version>3.1.1</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/rainbow@3.1.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:rake@13.4.2">
+      <name>rake</name>
+      <version>13.4.2</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/rake@13.4.2</purl>
+    </component>
+    <component type="library" bom-ref="gem:rbs@4.4.1">
+      <name>rbs</name>
+      <version>4.4.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>BSD-2-Clause AND Ruby</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/rbs@4.4.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:rdoc@8.2.0">
+      <name>rdoc</name>
+      <version>8.2.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby OR GPL-2.0-only</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/rdoc@8.2.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:regexp_parser@2.13.1">
+      <name>regexp_parser</name>
+      <version>2.13.1</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/regexp_parser@2.13.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:reline@0.8.0">
+      <name>reline</name>
+      <version>0.8.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/reline@0.8.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:rspec@3.13.2">
+      <name>rspec</name>
+      <version>3.13.2</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/rspec@3.13.2</purl>
+    </component>
+    <component type="library" bom-ref="gem:rspec-core@3.13.7">
+      <name>rspec-core</name>
+      <version>3.13.7</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/rspec-core@3.13.7</purl>
+    </component>
+    <component type="library" bom-ref="gem:rspec-expectations@3.13.6">
+      <name>rspec-expectations</name>
+      <version>3.13.6</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/rspec-expectations@3.13.6</purl>
+    </component>
+    <component type="library" bom-ref="gem:rspec-mocks@3.13.9">
+      <name>rspec-mocks</name>
+      <version>3.13.9</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/rspec-mocks@3.13.9</purl>
+    </component>
+    <component type="library" bom-ref="gem:rspec-support@3.13.8">
+      <name>rspec-support</name>
+      <version>3.13.8</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/rspec-support@3.13.8</purl>
+    </component>
+    <component type="library" bom-ref="gem:rubocop@1.92.2">
+      <name>rubocop</name>
+      <version>1.92.2</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/rubocop@1.92.2</purl>
+    </component>
+    <component type="library" bom-ref="gem:rubocop-ast@1.51.0">
+      <name>rubocop-ast</name>
+      <version>1.51.0</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/rubocop-ast@1.51.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:rubocop-rspec@3.10.2">
+      <name>rubocop-rspec</name>
+      <version>3.10.2</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/rubocop-rspec@3.10.2</purl>
+    </component>
+    <component type="library" bom-ref="gem:ruby-progressbar@1.13.0">
+      <name>ruby-progressbar</name>
+      <version>1.13.0</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/ruby-progressbar@1.13.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:securerandom@0.4.1">
+      <name>securerandom</name>
+      <version>0.4.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/securerandom@0.4.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:simplecov@1.4.0">
+      <name>simplecov</name>
+      <version>1.4.0</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/simplecov@1.4.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:sqlite3@2.12.0">
+      <name>sqlite3</name>
+      <version>2.12.0</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/sqlite3@2.12.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:thor@1.5.0">
+      <name>thor</name>
+      <version>1.5.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/thor@1.5.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:timeout@0.6.1">
+      <name>timeout</name>
+      <version>0.6.1</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/timeout@0.6.1</purl>
+    </component>
+    <component type="library" bom-ref="gem:tsort@0.2.0">
+      <name>tsort</name>
+      <version>0.2.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/tsort@0.2.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:turbo-rails@2.0.23">
+      <name>turbo-rails</name>
+      <version>2.0.23</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/turbo-rails@2.0.23</purl>
+    </component>
+    <component type="library" bom-ref="gem:tzinfo@2.0.6">
+      <name>tzinfo</name>
+      <version>2.0.6</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/tzinfo@2.0.6</purl>
+    </component>
+    <component type="library" bom-ref="gem:tzinfo-data@1.2026.6">
+      <name>tzinfo-data</name>
+      <version>1.2026.6</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/tzinfo-data@1.2026.6</purl>
+    </component>
+    <component type="library" bom-ref="gem:unicode-display_width@3.3.0">
+      <name>unicode-display_width</name>
+      <version>3.3.0</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/unicode-display_width@3.3.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:unicode-emoji@4.3.0">
+      <name>unicode-emoji</name>
+      <version>4.3.0</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/unicode-emoji@4.3.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:uri@1.1.4">
+      <name>uri</name>
+      <version>1.1.4</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <name>Ruby AND BSD-2-Clause</name>
+        </license>
+      </licenses>
+      <purl>pkg:gem/uri@1.1.4</purl>
+    </component>
+    <component type="library" bom-ref="gem:useragent@0.16.11">
+      <name>useragent</name>
+      <version>0.16.11</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/useragent@0.16.11</purl>
+    </component>
+    <component type="library" bom-ref="gem:websocket-driver@0.9.2">
+      <name>websocket-driver</name>
+      <version>0.9.2</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/websocket-driver@0.9.2</purl>
+    </component>
+    <component type="library" bom-ref="gem:websocket-extensions@0.3.0">
+      <name>websocket-extensions</name>
+      <version>0.3.0</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/websocket-extensions@0.3.0</purl>
+    </component>
+    <component type="library" bom-ref="gem:yard@0.9.45">
+      <name>yard</name>
+      <version>0.9.45</version>
+      <scope>excluded</scope>
+      <purl>pkg:gem/yard@0.9.45</purl>
+    </component>
+    <component type="library" bom-ref="gem:zeitwerk@2.8.4">
+      <name>zeitwerk</name>
+      <version>2.8.4</version>
+      <scope>required</scope>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:gem/zeitwerk@2.8.4</purl>
+    </component>
+  </components>
+</bom>

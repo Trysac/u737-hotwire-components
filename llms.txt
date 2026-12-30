@@ -1,7 +1,7 @@
 # hotwire-components
 
-> Accessible Rails view components for Hotwire: dialog, tabs, inline edit, toast and infinite list, with Turbo and Stimulus Gem `u737-hotwire-components`, module `Trysac::HotwireComponents`, MIT licensed, Ruby >= 4.0,
-> standard library only.
+> Accessible Rails view components for Hotwire: dialog, tabs, inline edit, toast and infinite list, with Turbo and Stimulus. Gem `u737-hotwire-components`, module `Trysac::HotwireComponents`, MIT licensed, Ruby >= 4.0,
+> depends on Rails 8.1 and turbo-rails 2.
 
 ## Docs
 
