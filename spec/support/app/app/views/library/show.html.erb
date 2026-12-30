@@ -1,0 +1,23 @@
+<%= hotwire_dialog(id: "edit", title: "Edit") do %>
+  <p>Change the book.</p>
+<% end %>
+<%= hotwire_dialog(id: "remove", title: "Remove") %>
+
+<%= hotwire_tabs(id: "book", label: "Book") do |tabs| %>
+  <% tabs.tab("Details") do %><p>Details of the book</p><% end %>
+  <% tabs.tab("Reviews") do %><p>Reviews of the book</p><% end %>
+  <% tabs.tab("Copies") do %><p>Copies of the book</p><% end %>
+<% end %>
+<%= hotwire_tabs(id: "author", label: "Author") do |tabs| %>
+  <% tabs.tab("Life") do %><p>Life of the author</p><% end %>
+  <% tabs.tab("Books") do %><p>Books of the author</p><% end %>
+<% end %>
+
+<div id="hc-toasts">
+  <%= hotwire_toast("Saved", type: :success) %>
+  <%= hotwire_toast("Not saved", type: :error) %>
+</div>
+
+<%= hotwire_infinite_list(@books, id: "books", next_page: library_path(page: 2)) do |book| %>
+  <p><%= hotwire_inline_edit(book, :title) %></p>
+<% end %>

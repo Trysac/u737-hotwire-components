@@ -1,13 +1,14 @@
 # frozen_string_literal: true
 
+require "turbo-rails"
 require_relative "hotwire_components/version"
-require_relative "hotwire_components/blank_input_error"
-require_relative "hotwire_components/text"
+require_relative "hotwire_components/helpers"
+require_relative "hotwire_components/turbo_stream_helper"
+require_relative "hotwire_components/engine"
 
-# The namespace of the Trysac factory's Ruby libraries.
+# Namespace of the Trysac gems.
 module Trysac
-  # Accessible Rails view components for Hotwire: dialog, tabs, inline edit, toast and infinite list,
-  # with Turbo and Stimulus
+  # Accessible view components for Rails applications that use Turbo and Stimulus.
   module HotwireComponents
   end
 end

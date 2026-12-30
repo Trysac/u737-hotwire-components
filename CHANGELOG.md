@@ -9,4 +9,6 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- View helpers for a dialog, tabs, inline edit, toast and infinite list, a Turbo Stream helper for toasts and four
+  Stimulus controllers.
 - Initial project structure from the factory utility template.

@@ -24,6 +24,10 @@ Gem::Specification.new do |spec|
   spec.metadata["changelog_uri"] = "#{spec.homepage}/blob/main/CHANGELOG.md"
   spec.metadata["rubygems_mfa_required"] = "true"
 
-  spec.files = Dir["lib/**/*.rb", "CHANGELOG.md", "LICENSE", "README.md"]
+  spec.files = Dir["lib/**/*.{rb,js}", "CHANGELOG.md", "LICENSE", "README.md"]
   spec.require_paths = ["lib"]
+
+  spec.add_dependency "rails", ">=8.1", "<9"
+
+  spec.add_dependency "turbo-rails", ">=2.0", "<3"
 end
